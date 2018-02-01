@@ -1,0 +1,1 @@
+This is just the working solutions for some of the HackerRank challenges solved in JAVA.
